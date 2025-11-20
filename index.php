@@ -26,7 +26,7 @@
 
   <div class="text-center mb-4">
     <img class="mb-4" src="assets/brand/bootstrap-solid.svg" alt="" width="72" height="72">
-    <h1 class="h3 mb-3 font-weight-normal">Form Login</h1>
+    <h1 class="h3 mb-3 font-weight-normal">Login fahri</h1>
     <p>Masukkan username dan password Anda dengan benar!</p>
   </div>
 
@@ -44,9 +44,8 @@
     <select class="form-control" name="level" required>
         <option value="pegawai">Pegawai</option>
         <option value="operator">Operator</option>
-        <option value="admin">Admin</option>
+        <option value="admin">Admini</option>
     </select>
-    <label>Pilih level user</label>
   </div>
 
   <div class="checkbox mb-3">

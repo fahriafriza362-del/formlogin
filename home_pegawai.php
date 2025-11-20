@@ -22,30 +22,30 @@ if ($_SESSION['level'] != "pegawai") {
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #f2f2f2;
+            background: #f5f1f5ff;
             padding: 20px;
         }
         .container {
-            background: #fff;
+            background: #6ac6e2ff;
             padding: 25px;
             width: 650px;
             margin: auto;
             margin-top: 50px;
             border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            box-shadow: 0 0 10px rgba(26, 28, 29, 1);
         }
         h2 {
-            color: #333;
+            color: #fffdfdff;
         }
         .logout-btn {
-            background: #e74c3c;
+            background: #e61818fa;
             padding: 10px 20px;
             color: white;
             text-decoration: none;
             border-radius: 5px;
         }
         .logout-btn:hover {
-            background: #c0392b;
+            background: #1b95dbff;
         }
     </style>
 </head>

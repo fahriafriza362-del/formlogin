@@ -19,6 +19,8 @@ if (!isset($_SESSION['username']) || $_SESSION['level'] != "admin") {
 
 <h2>Selamat datang, <b><?= $_SESSION['nama_lengkap']; ?></b> (Admin)</h2>
 <p>Anda berhasil login sebagai <b>Administrator</b>.</p>
+<p>kata-kata hari ini<p>
+    <P>tidak ada kata-kata seperti biasa kita ngoding<p>
 
 <a href="logout.php" class="btn btn-danger">Logout</a>
 
